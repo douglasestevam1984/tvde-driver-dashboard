@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>TVDE Driver Analytics Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>TVDE Driver Dashboard</h1>
+
+<p class="descricao">
+Dashboard para análise de ganhos e desempenho de motoristas TVDE
+</p>
+
+</header>
+
+<main class="container">
+
+<!-- FORM CORRIDA -->
+
+<section class="form-section">
+
+<h2>Adicionar Corrida</h2>
+
+<form id="formCorrida">
+
+<input type="number" id="valorCorrida" placeholder="Valor (€)" step="0.01" required>
+
+<input type="date" id="dataCorrida" required>
+
+<select id="plataformaCorrida">
+
+<option value="Uber">Uber</option>
+
+<option value="Bolt">Bolt</option>
+
+</select>
+
+<button type="submit">Adicionar</button>
+
+</form>
+
+</section>
+
+
+<!-- DASHBOARD -->
+
+<section class="dashboard">
+
+<div class="card ganho">
+
+<h2>Ganhos Hoje</h2>
+
+<p id="ganhosHoje">€0</p>
+
+</div>
+
+<div class="card ganho">
+
+<h2>Ganhos Semana</h2>
+
+<p id="ganhosSemana">€0</p>
+
+</div>
+
+<div class="card ganho">
+
+<h2>Ganhos Mês</h2>
+
+<p id="ganhosMes">€0</p>
+
+</div>
+
+<div class="card">
+
+<h2>Total Corridas</h2>
+
+<p id="totalCorridas">0</p>
+
+</div>
+
+<div class="card">
+
+<h2>Média por Corrida</h2>
+
+<p id="mediaCorrida">€0</p>
+
+</div>
+
+<div class="card">
+
+<h2>Ganho por Hora</h2>
+
+<p id="ganhoHora">€0</p>
+
+</div>
+
+<div class="card despesa">
+
+<h2>Despesas Semana</h2>
+
+<p id="despesasSemana">€0</p>
+
+</div>
+
+<div class="card lucro">
+
+<h2>Lucro Estimado</h2>
+
+<p id="lucroSemana">€0</p>
+
+</div>
+
+</section>
+
+
+<!-- DESPESAS -->
+
+<section class="form-section">
+
+<h2>Adicionar Despesa</h2>
+
+<form id="formDespesa">
+
+<select id="tipoDespesa">
+
+<option value="combustivel">Combustível</option>
+
+<option value="operador">Taxa Operador</option>
+
+<option value="lavagens">Lavagem</option>
+
+<option value="manutencao">Manutenção</option>
+
+</select>
+
+<input type="number" id="valorDespesa" placeholder="Valor (€)" step="0.01">
+
+<button type="submit">Adicionar</button>
+
+<button type="button" id="resetSemana">Resetar Semana</button>
+
+</form>
+
+</section>
+
+
+<!-- FATURAMENTO SEMANA -->
+
+<section class="semana-section">
+
+<h2>Ganhos por Dia</h2>
+
+<div class="semana-grid">
+
+<div class="dia-card"><span>Seg</span><strong id="seg">€0</strong></div>
+
+<div class="dia-card"><span>Ter</span><strong id="ter">€0</strong></div>
+
+<div class="dia-card"><span>Qua</span><strong id="qua">€0</strong></div>
+
+<div class="dia-card"><span>Qui</span><strong id="qui">€0</strong></div>
+
+<div class="dia-card"><span>Sex</span><strong id="sex">€0</strong></div>
+
+<div class="dia-card"><span>Sáb</span><strong id="sab">€0</strong></div>
+
+<div class="dia-card"><span>Dom</span><strong id="dom">€0</strong></div>
+
+</div>
+
+</section>
+
+
+<!-- GRÁFICOS -->
+
+<section class="grafico-section">
+
+<h2>Ganhos da Semana</h2>
+
+<canvas id="graficoGanhos"></canvas>
+
+</section>
+
+
+<section class="grafico-section">
+
+<h2>Distribuição por Plataforma</h2>
+
+<canvas id="graficoPlataforma"></canvas>
+
+</section>
+
+
+<!-- RELATÓRIO -->
+
+<section class="filtros-dashboard">
+
+<h2>Relatórios</h2>
+
+<div class="filtros">
+
+<button id="btnSemanaAtual">Semana Atual</button>
+
+<button id="btnSemanaPassada">Semana Passada</button>
+
+<button id="btnExportarRelatorio">Exportar Relatório</button>
+
+</div>
+
+</section>
+
+
+<!-- LISTA -->
+
+<section class="lista-corridas">
+
+<h2>Corridas Registradas</h2>
+
+<ul id="listaCorridas"></ul>
+
+</section>
+
+</main>
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

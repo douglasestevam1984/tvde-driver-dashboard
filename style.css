@@ -1,0 +1,270 @@
+/* =====================
+BASE
+===================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background: #f4f6f8;
+  color: #333;
+}
+
+/* =====================
+HEADER
+===================== */
+
+header {
+  background: #111;
+  color: white;
+  padding: 24px;
+  text-align: center;
+}
+
+.descricao {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-top: 6px;
+}
+
+/* =====================
+LAYOUT
+===================== */
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px 20px 60px;
+}
+
+/* =====================
+FORMULÁRIO
+===================== */
+
+.form-section {
+  margin-bottom: 40px;
+}
+
+.form-section h2 {
+  margin-bottom: 10px;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+input,
+select {
+  padding: 10px;
+  font-size: 15px;
+  flex: 1;
+  min-width: 150px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* =====================
+BOTÕES
+===================== */
+
+button {
+  background: #111;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #333;
+}
+
+#resetSemana {
+  background: #666;
+}
+
+#resetSemana:hover {
+  background: #444;
+}
+
+/* =====================
+DASHBOARD
+===================== */
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+/* =====================
+CARDS
+===================== */
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  border-top: 4px solid #111;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card h2 {
+  font-size: 13px;
+  color: #777;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* cores dos cards */
+
+.card.ganho {
+  border-top: 4px solid #27ae60;
+}
+
+.card.despesa {
+  border-top: 4px solid #e74c3c;
+}
+
+.card.lucro {
+  border-top: 4px solid #3498db;
+}
+
+/* =====================
+LISTA DE CORRIDAS
+===================== */
+
+.lista-corridas ul {
+  list-style: none;
+}
+
+.lista-corridas li {
+  background: white;
+  margin-bottom: 10px;
+  padding: 14px;
+  border-radius: 6px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.lista-corridas button {
+  background: #e74c3c;
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+.lista-corridas button:hover {
+  background: #c0392b;
+}
+
+/* =====================
+PAINEL SEMANA
+===================== */
+
+.semana-section {
+  margin-bottom: 40px;
+}
+
+.semana-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+}
+
+.dia-card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+}
+
+.dia-card span {
+  display: block;
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 5px;
+}
+
+.dia-card strong {
+  font-size: 20px;
+}
+
+/* =====================
+GRÁFICO
+===================== */
+
+.grafico-section {
+  margin-top: 40px;
+}
+
+canvas {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* =====================
+FILTROS
+===================== */
+
+.filtros-dashboard {
+  margin-bottom: 40px;
+}
+
+.filtros {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filtros button {
+  background: #2c3e50;
+}
+
+.filtros button:hover {
+  background: #1a252f;
+}
+
+/* =====================
+RESPONSIVO
+===================== */
+
+@media (max-width: 600px) {
+  form {
+    flex-direction: column;
+  }
+
+  input,
+  select,
+  button {
+    width: 100%;
+  }
+}
